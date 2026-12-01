@@ -4,7 +4,7 @@ title = 'Studio open call'
 [extra]
 archive = true
 frontpage = true
-subtitle = 'Shared studio available for rent now'
+subtitle = 'Shared studio available for rent'
 description = 'Join Prachtsaal Studio, a creative studio in Neukölln, Berlin'
 date = 2026-11-26
 endDate = 2026-12-31
